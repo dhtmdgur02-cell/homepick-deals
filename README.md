@@ -57,12 +57,15 @@ python3 scripts/update_price.py --input today.json
 ```
 
 4. `data/deals.json`을 커밋·푸시하면 1~2분 뒤 사이트에 반영됩니다.
+   Pages 소스가 `gh-pages` 브랜치이므로 `git push origin main && git push origin main:gh-pages`로
+   두 브랜치를 함께 올립니다(`bash deploy.sh` 한 번으로 같은 일이 됩니다).
 
 같은 날짜 기록이 이미 있으면 덮어쓰므로 하루에 두 번 돌려도 기록이 늘지 않습니다.
 
 ## 배포
 
-- GitHub Pages: `Settings → Pages → Source: Deploy from a branch → Branch: main, 폴더: / (root)`
+- GitHub Pages: `Settings → Pages → Source: Deploy from a branch → Branch: gh-pages, 폴더: / (root)`
+  - Pages API(`POST /repos/.../pages`)는 현재 GitHub 앱 권한에서 403이라, `gh-pages` 브랜치를 처음 push할 때 GitHub가 자동으로 켭니다.
 - 주소: `https://dhtmdgur02-cell.github.io/homepick-deals/`
 - 상품 이미지는 쿠팡 썸네일 CDN을 직접 불러옵니다(`referrerpolicy="no-referrer"`).
 
