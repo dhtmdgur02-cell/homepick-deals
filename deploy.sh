@@ -18,6 +18,12 @@ if ! git remote get-url origin >/dev/null 2>&1; then
   git remote add origin "https://github.com/${OWNER}/${REPO}.git"
 fi
 
+# 커밋 작성자 정보가 없으면 이 저장소에만 채워 넣는다 (--global 변경 없음)
+if ! git config user.email >/dev/null 2>&1; then
+  git config user.name "${OWNER}"
+  git config user.email "${OWNER}@users.noreply.github.com"
+fi
+
 git add -A
 if ! git diff --cached --quiet; then
   git commit -q -m "chore: 사이트 배포 $(date +%F)"
@@ -26,9 +32,10 @@ fi
 git branch -M "$BRANCH"
 git push -u origin "$BRANCH"
 
-# Pages 활성화 (이미 켜져 있으면 409가 나며 무시해도 됨)
-gh api -X POST "/repos/${OWNER}/${REPO}/pages" \
-  -f 'source[branch]='"${BRANCH}" -f 'source[path]=/' >/dev/null 2>&1 \
-  && echo "pages: enabled" || echo "pages: API로 켜지 못했습니다(이미 켜졌거나 권한 부족) — Settings → Pages에서 main /(root) 확인"
+# GitHub Pages는 이 저장소에서 gh-pages 브랜치를 소스로 쓴다.
+# gh-pages가 없으면 push하는 순간 Pages가 자동으로 켜진다(API 호출은 권한 403으로 막힘).
+# 그래서 배포할 때마다 main과 gh-pages를 같은 커밋으로 맞춰 둔다.
+git push -f origin "${BRANCH}:gh-pages"
+echo "pages source branch: gh-pages (main과 동일 커밋)"
 
 echo "site: https://${OWNER}.github.io/${REPO}/"
