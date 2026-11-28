@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>홈픽 데일리딜 · 오늘의 생필품·살림템 할인 체크</title>
+<meta name="description" content="매일 저녁 쿠팡 생필품·주방살림·가젯 특가의 가격과 할인율을 다시 확인해 정리합니다." />
+<meta name="theme-color" content="#111827" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="홈픽 데일리딜 · 오늘의 생필품·살림템 할인 체크" />
+<meta property="og:description" content="매일 저녁 쿠팡 생필품·주방살림·가젯 특가의 가격과 할인율을 다시 확인해 정리합니다." />
+<meta property="og:image" content="https://dhtmdgur02-cell.github.io/homepick-deals/assets/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:url" content="https://dhtmdgur02-cell.github.io/homepick-deals/" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://thumbnail.coupangcdn.com" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="brand"><span class="brand-mark">홈픽</span> 데일리딜</p>
+    <h1>오늘의 생필품·살림템<br>할인 체크</h1>
+    <p class="lede">매일 저녁, 같은 상품의 쿠팡 가격을 다시 확인해 올립니다. 가격이 내려간 상품이 먼저 보이고, 오르고 내린 폭도 함께 표시합니다.</p>
+    <ul class="stats" id="stats">
+      <li><span class="k">업데이트</span><span class="v" id="stat-updated">—</span></li>
+      <li><span class="k">등록 상품</span><span class="v" id="stat-count">—</span></li>
+      <li><span class="k">최고 할인</span><span class="v" id="stat-best">—</span></li>
+    </ul>
+  </div>
+</header>
+
+<div class="disclosure" role="note">
+  <div class="wrap">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+</div>
+
+<main class="wrap">
+  <section class="controls" aria-label="상품 필터와 정렬">
+    <div class="chips" id="filters" role="group" aria-label="카테고리">
+      <button type="button" class="chip is-active" data-category="전체">전체</button>
+      <button type="button" class="chip" data-category="생필품">생필품</button>
+      <button type="button" class="chip" data-category="주방·살림">주방·살림</button>
+      <button type="button" class="chip" data-category="가젯·특가">가젯·특가</button>
+    </div>
+    <label class="sort">
+      <span class="sort-label">정렬</span>
+      <select id="sort">
+        <option value="discount">할인율 높은 순</option>
+        <option value="price-asc">가격 낮은 순</option>
+        <option value="price-desc">가격 높은 순</option>
+        <option value="reviews">상품평 많은 순</option>
+      </select>
+    </label>
+  </section>
+
+  <section class="top3" id="top3" aria-label="오늘의 할인 TOP 3" hidden></section>
+
+  <section class="grid" id="grid" aria-label="상품 목록"></section>
+  <p class="empty" id="empty" hidden>이 조건에 맞는 상품이 없습니다.</p>
+
+  <section class="about">
+    <h2>가격은 이렇게 확인합니다</h2>
+    <ul>
+      <li>사이트에 올라온 가격은 <strong>기준 시각의 쿠팡 판매가</strong>입니다. 쿠폰·카드·와우할인에 따라 실제 결제 금액은 달라질 수 있습니다.</li>
+      <li>상품을 누르면 쿠팡 상품 페이지로 이동하며, 그 화면의 가격이 가장 최신 값입니다.</li>
+      <li>같은 상품을 매일 다시 확인해 가격이 내려가면 <span class="tag tag-down">내림</span>, 올라가면 <span class="tag tag-up">오름</span>으로 표시합니다. 첫날 상품은 <span class="tag tag-new">기준가 등록</span>으로 표시됩니다.</li>
+      <li>품절·판매 종료된 상품은 목록에서 내립니다.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    <p>가격·재고·배송 정보는 쿠팡 사정에 따라 예고 없이 바뀔 수 있습니다. 구매 전 상품 페이지에서 최종 가격을 확인해 주세요.</p>
+    <p class="copy">홈픽 데일리딜 · 매일 저녁 업데이트</p>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

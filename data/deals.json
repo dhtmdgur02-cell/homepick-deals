@@ -1,0 +1,254 @@
+{
+  "updatedAt": "2026-11-28T22:48:00+09:00",
+  "currency": "KRW",
+  "note": "쿠팡 판매가 기준. 쿠폰·카드 할인에 따라 결제 금액은 달라질 수 있습니다.",
+  "items": [
+    {
+      "id": "samdasoo-2l-12",
+      "name": "제주삼다수 무라벨 생수, 2L, 12개",
+      "category": "생필품",
+      "price": 12980,
+      "originalPrice": 14980,
+      "discountRate": 13,
+      "rocket": false,
+      "reviews": 1113200,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/4e7b/d5056f2e8f435b68a9a71aebf7dbf7350e1fcb0a5f595a4bdcf1675704d6.jpg",
+      "url": "https://link.coupang.com/a/i26Cem31cO",
+      "sourceUrl": "https://www.coupang.com/vp/products/9725928342?itemId=29105043423&vendorItemId=95091295988",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "price": 12980
+        }
+      ]
+    },
+    {
+      "id": "codi-lavender-30m-30",
+      "name": "코디 라벤더 3겹 롤화장지, 30m, 30롤",
+      "category": "생필품",
+      "price": 12900,
+      "originalPrice": 20900,
+      "discountRate": 38,
+      "rocket": true,
+      "reviews": 206421,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/21527656229925-8997eeee-443c-41d8-84f5-2821f75fa121.jpg",
+      "url": "https://link.coupang.com/a/i26q03aPAG",
+      "sourceUrl": "https://www.coupang.com/vp/products/7139251151?itemId=17920653689&vendorItemId=3000136317",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "price": 12900
+        }
+      ]
+    },
+    {
+      "id": "hatban-210g-24",
+      "name": "CJ 햇반 백미밥, 210g, 24개",
+      "category": "생필품",
+      "price": 26080,
+      "originalPrice": 32890,
+      "discountRate": 20,
+      "rocket": true,
+      "reviews": 594302,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/368025593350777-4e8ba80a-a697-4d14-aeae-92c086317118.jpg",
+      "url": "https://link.coupang.com/a/i26sb3L2Rw",
+      "sourceUrl": "https://www.coupang.com/vp/products/9509930958?itemId=1052228937&vendorItemId=90950003988",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "price": 26080
+        }
+      ]
+    },
+    {
+      "id": "halobin-decaf-1kg",
+      "name": "헤일로빈 디카페인 콜롬비아 수프리모 원두, 1kg, 홀빈",
+      "category": "생필품",
+      "price": 34920,
+      "originalPrice": 44900,
+      "discountRate": 22,
+      "rocket": false,
+      "reviews": 631,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/68e1/8daf6854b0e0a31aec2a81cc0b406ed04eae5ee72f76fe67dfa3d6575204.png",
+      "url": "https://link.coupang.com/a/i26ttJpHj2",
+      "sourceUrl": "https://www.coupang.com/vp/products/7481340380?itemId=19542705492&vendorItemId=90547867808",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "price": 34920
+        }
+      ]
+    },
+    {
+      "id": "tamsa-kitchentowel-12",
+      "name": "탐사 깨끗한 플러스 키친타올 2겹 250매, 12롤",
+      "category": "생필품",
+      "price": 14490,
+      "originalPrice": 19900,
+      "discountRate": 27,
+      "rocket": true,
+      "reviews": 39282,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/88c1/4b3d9144c449e440c3c6539614f2244ecfa6eca6bcf104beb34b9fc5941b.jpg",
+      "url": "https://link.coupang.com/a/i26uBt1B3A",
+      "sourceUrl": "https://www.coupang.com/vp/products/6577880987?itemId=14790481780&vendorItemId=82030426653",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "price": 14490
+        }
+      ]
+    },
+    {
+      "id": "persil-refill-2l-6",
+      "name": "퍼실 딥클린 플러스 라벤더젤 드럼용 세제 리필, 2L, 6개",
+      "category": "생필품",
+      "price": 44340,
+      "originalPrice": 137400,
+      "discountRate": 67,
+      "rocket": true,
+      "reviews": 145631,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/c6340da0-dcb4-49d5-9a65-042ca3bf20905286070545996630373.png",
+      "url": "https://link.coupang.com/a/i26vH34mXI",
+      "sourceUrl": "https://www.coupang.com/vp/products/8505512562?itemId=29004822276&vendorItemId=95250853602",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "price": 44340
+        }
+      ]
+    },
+    {
+      "id": "scotchbrite-scrubber-20",
+      "name": "스카치브라이트 강력 다목적 패드 수세미 중형, 10개입, 2개",
+      "category": "주방·살림",
+      "price": 16250,
+      "originalPrice": 50300,
+      "discountRate": 67,
+      "rocket": true,
+      "reviews": 14278,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/82761387060929-53300f5d-a7ef-4481-b352-1d40a8a560a9.jpg",
+      "url": "https://link.coupang.com/a/i26wIHFjci",
+      "sourceUrl": "https://www.coupang.com/vp/products/8000288156?itemId=22276680173&vendorItemId=86951430393",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "price": 16250
+        }
+      ]
+    },
+    {
+      "id": "prime-pan-rack-4",
+      "name": "프라임 높이조절 후라이팬 정리대, 4단",
+      "category": "주방·살림",
+      "price": 16050,
+      "originalPrice": 16900,
+      "discountRate": 5,
+      "rocket": true,
+      "reviews": 1988,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/45bd/896f02bdc483a5e835a52000a00f9d36004b062fa78b982df0274b86d1df.jpg",
+      "url": "https://link.coupang.com/a/i2oPiuCeEm",
+      "sourceUrl": "https://www.coupang.com/vp/products/7675707?itemId=33582878&vendorItemId=3049616215",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "price": 16050
+        }
+      ]
+    },
+    {
+      "id": "domus-drum-slicer",
+      "name": "도무스 드럼통 안전 채칼, 그린, 1세트",
+      "category": "주방·살림",
+      "price": 26530,
+      "originalPrice": 42000,
+      "discountRate": 36,
+      "rocket": true,
+      "reviews": 596,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2022/12/14/18/2/fdaa5ffb-42a9-4cda-a0dc-dd4cb476bad2.jpg",
+      "url": "https://link.coupang.com/a/i2qKyjcQCq",
+      "sourceUrl": "https://www.coupang.com/vp/products/6994784097?itemId=17131344012&vendorItemId=84304459321",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "price": 26530
+        }
+      ]
+    },
+    {
+      "id": "hankyung-humidifier-4l",
+      "name": "한경희 가열살균 복합식 가습기 통세척 4L",
+      "category": "가젯·특가",
+      "price": 89900,
+      "originalPrice": 129900,
+      "discountRate": 30,
+      "rocket": false,
+      "reviews": 682,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/488f/2f5b3664efd260a31bd659305cbe62ba8a821fe9dbfbac8e0f974bbd7d02.png",
+      "url": "https://link.coupang.com/a/i26Du79kUS",
+      "sourceUrl": "https://www.coupang.com/vp/products/9706913308?itemId=29040704172&vendorItemId=93593490510",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "price": 89900
+        }
+      ]
+    },
+    {
+      "id": "wostins-turbo-blower",
+      "name": "우스틴스 충전식 무선 미니 터보 송풍기, 1세트",
+      "category": "가젯·특가",
+      "price": 43230,
+      "originalPrice": 90000,
+      "discountRate": 51,
+      "rocket": true,
+      "reviews": 744,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/99fe/f77edfdb85a436278b232945fd727016a8316fb4568d68cfa8ff1cb4deb7.jpg",
+      "url": "https://link.coupang.com/a/i26yR1L8YS",
+      "sourceUrl": "https://www.coupang.com/vp/products/8411408971?itemId=24320800297&vendorItemId=91673737572",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "price": 43230
+        }
+      ]
+    },
+    {
+      "id": "mihol-window-robot",
+      "name": "미홀 W15S 스마트 창문 로봇청소기, 화이트",
+      "category": "가젯·특가",
+      "price": 53670,
+      "originalPrice": 90900,
+      "discountRate": 40,
+      "rocket": true,
+      "reviews": 159,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/3e44/15c27a47a76eb151a0ade4156c8e67e1534aa26176172ff9196cbb6e8ad4.jpg",
+      "url": "https://link.coupang.com/a/i26zRd9mJU",
+      "sourceUrl": "https://www.coupang.com/vp/products/8511256537?itemId=24636807887&vendorItemId=91647732494",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "price": 53670
+        }
+      ]
+    },
+    {
+      "id": "bosch-gsr120li",
+      "name": "보쉬 충전 전동 드릴 드라이버 1B GSR 120-LI",
+      "category": "가젯·특가",
+      "price": 77150,
+      "originalPrice": 187000,
+      "discountRate": 58,
+      "rocket": true,
+      "reviews": 182,
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/03/04/11/5/2be48622-ff40-48f1-90de-3e6b16d0446c.jpg",
+      "url": "https://link.coupang.com/a/i26A8JHSDI",
+      "sourceUrl": "https://www.coupang.com/vp/products/9411369136?itemId=27964424507&vendorItemId=94922436471",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "price": 77150
+        }
+      ]
+    }
+  ]
+}
