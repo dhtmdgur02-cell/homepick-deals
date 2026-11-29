@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:48:00+09:00",
+  "updatedAt": "2026-11-29T21:36:36+09:00",
   "currency": "KRW",
   "note": "쿠팡 판매가 기준. 쿠폰·카드 할인에 따라 결제 금액은 달라질 수 있습니다.",
   "items": [
@@ -11,13 +11,17 @@
       "originalPrice": 14980,
       "discountRate": 13,
       "rocket": false,
-      "reviews": 1113200,
+      "reviews": 1113289,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/4e7b/d5056f2e8f435b68a9a71aebf7dbf7350e1fcb0a5f595a4bdcf1675704d6.jpg",
       "url": "https://link.coupang.com/a/i26Cem31cO",
       "sourceUrl": "https://www.coupang.com/vp/products/9725928342?itemId=29105043423&vendorItemId=95091295988",
       "history": [
         {
           "date": "2026-11-28",
+          "price": 12980
+        },
+        {
+          "date": "2026-11-29",
           "price": 12980
         }
       ]
@@ -30,13 +34,17 @@
       "originalPrice": 20900,
       "discountRate": 38,
       "rocket": true,
-      "reviews": 206421,
+      "reviews": 206463,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/21527656229925-8997eeee-443c-41d8-84f5-2821f75fa121.jpg",
       "url": "https://link.coupang.com/a/i26q03aPAG",
       "sourceUrl": "https://www.coupang.com/vp/products/7139251151?itemId=17920653689&vendorItemId=3000136317",
       "history": [
         {
           "date": "2026-11-28",
+          "price": 12900
+        },
+        {
+          "date": "2026-11-29",
           "price": 12900
         }
       ]
@@ -47,15 +55,19 @@
       "category": "생필품",
       "price": 26080,
       "originalPrice": 32890,
-      "discountRate": 20,
+      "discountRate": 21,
       "rocket": true,
-      "reviews": 594302,
+      "reviews": 594823,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/368025593350777-4e8ba80a-a697-4d14-aeae-92c086317118.jpg",
       "url": "https://link.coupang.com/a/i26sb3L2Rw",
       "sourceUrl": "https://www.coupang.com/vp/products/9509930958?itemId=1052228937&vendorItemId=90950003988",
       "history": [
         {
           "date": "2026-11-28",
+          "price": 26080
+        },
+        {
+          "date": "2026-11-29",
           "price": 26080
         }
       ]
@@ -76,6 +88,10 @@
         {
           "date": "2026-11-28",
           "price": 34920
+        },
+        {
+          "date": "2026-11-29",
+          "price": 34920
         }
       ]
     },
@@ -87,13 +103,17 @@
       "originalPrice": 19900,
       "discountRate": 27,
       "rocket": true,
-      "reviews": 39282,
+      "reviews": 39296,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/88c1/4b3d9144c449e440c3c6539614f2244ecfa6eca6bcf104beb34b9fc5941b.jpg",
       "url": "https://link.coupang.com/a/i26uBt1B3A",
       "sourceUrl": "https://www.coupang.com/vp/products/6577880987?itemId=14790481780&vendorItemId=82030426653",
       "history": [
         {
           "date": "2026-11-28",
+          "price": 14490
+        },
+        {
+          "date": "2026-11-29",
           "price": 14490
         }
       ]
@@ -104,15 +124,19 @@
       "category": "생필품",
       "price": 44340,
       "originalPrice": 137400,
-      "discountRate": 67,
+      "discountRate": 68,
       "rocket": true,
-      "reviews": 145631,
+      "reviews": 145646,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/c6340da0-dcb4-49d5-9a65-042ca3bf20905286070545996630373.png",
       "url": "https://link.coupang.com/a/i26vH34mXI",
       "sourceUrl": "https://www.coupang.com/vp/products/8505512562?itemId=29004822276&vendorItemId=95250853602",
       "history": [
         {
           "date": "2026-11-28",
+          "price": 44340
+        },
+        {
+          "date": "2026-11-29",
           "price": 44340
         }
       ]
@@ -123,15 +147,19 @@
       "category": "주방·살림",
       "price": 16250,
       "originalPrice": 50300,
-      "discountRate": 67,
+      "discountRate": 68,
       "rocket": true,
-      "reviews": 14278,
+      "reviews": 14288,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/82761387060929-53300f5d-a7ef-4481-b352-1d40a8a560a9.jpg",
       "url": "https://link.coupang.com/a/i26wIHFjci",
       "sourceUrl": "https://www.coupang.com/vp/products/8000288156?itemId=22276680173&vendorItemId=86951430393",
       "history": [
         {
           "date": "2026-11-28",
+          "price": 16250
+        },
+        {
+          "date": "2026-11-29",
           "price": 16250
         }
       ]
@@ -144,13 +172,17 @@
       "originalPrice": 16900,
       "discountRate": 5,
       "rocket": true,
-      "reviews": 1988,
+      "reviews": 1990,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/45bd/896f02bdc483a5e835a52000a00f9d36004b062fa78b982df0274b86d1df.jpg",
       "url": "https://link.coupang.com/a/i2oPiuCeEm",
       "sourceUrl": "https://www.coupang.com/vp/products/7675707?itemId=33582878&vendorItemId=3049616215",
       "history": [
         {
           "date": "2026-11-28",
+          "price": 16050
+        },
+        {
+          "date": "2026-11-29",
           "price": 16050
         }
       ]
@@ -161,7 +193,7 @@
       "category": "주방·살림",
       "price": 26530,
       "originalPrice": 42000,
-      "discountRate": 36,
+      "discountRate": 37,
       "rocket": true,
       "reviews": 596,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2022/12/14/18/2/fdaa5ffb-42a9-4cda-a0dc-dd4cb476bad2.jpg",
@@ -170,6 +202,10 @@
       "history": [
         {
           "date": "2026-11-28",
+          "price": 26530
+        },
+        {
+          "date": "2026-11-29",
           "price": 26530
         }
       ]
@@ -180,15 +216,19 @@
       "category": "가젯·특가",
       "price": 89900,
       "originalPrice": 129900,
-      "discountRate": 30,
+      "discountRate": 31,
       "rocket": false,
-      "reviews": 682,
+      "reviews": 689,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/488f/2f5b3664efd260a31bd659305cbe62ba8a821fe9dbfbac8e0f974bbd7d02.png",
       "url": "https://link.coupang.com/a/i26Du79kUS",
       "sourceUrl": "https://www.coupang.com/vp/products/9706913308?itemId=29040704172&vendorItemId=93593490510",
       "history": [
         {
           "date": "2026-11-28",
+          "price": 89900
+        },
+        {
+          "date": "2026-11-29",
           "price": 89900
         }
       ]
@@ -199,15 +239,19 @@
       "category": "가젯·특가",
       "price": 43230,
       "originalPrice": 90000,
-      "discountRate": 51,
+      "discountRate": 52,
       "rocket": true,
-      "reviews": 744,
+      "reviews": 746,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/99fe/f77edfdb85a436278b232945fd727016a8316fb4568d68cfa8ff1cb4deb7.jpg",
       "url": "https://link.coupang.com/a/i26yR1L8YS",
       "sourceUrl": "https://www.coupang.com/vp/products/8411408971?itemId=24320800297&vendorItemId=91673737572",
       "history": [
         {
           "date": "2026-11-28",
+          "price": 43230
+        },
+        {
+          "date": "2026-11-29",
           "price": 43230
         }
       ]
@@ -218,7 +262,7 @@
       "category": "가젯·특가",
       "price": 53670,
       "originalPrice": 90900,
-      "discountRate": 40,
+      "discountRate": 41,
       "rocket": true,
       "reviews": 159,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/3e44/15c27a47a76eb151a0ade4156c8e67e1534aa26176172ff9196cbb6e8ad4.jpg",
@@ -228,6 +272,10 @@
         {
           "date": "2026-11-28",
           "price": 53670
+        },
+        {
+          "date": "2026-11-29",
+          "price": 53670
         }
       ]
     },
@@ -235,11 +283,11 @@
       "id": "bosch-gsr120li",
       "name": "보쉬 충전 전동 드릴 드라이버 1B GSR 120-LI",
       "category": "가젯·특가",
-      "price": 77150,
+      "price": 97980,
       "originalPrice": 187000,
-      "discountRate": 58,
+      "discountRate": 48,
       "rocket": true,
-      "reviews": 182,
+      "reviews": 187,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/03/04/11/5/2be48622-ff40-48f1-90de-3e6b16d0446c.jpg",
       "url": "https://link.coupang.com/a/i26A8JHSDI",
       "sourceUrl": "https://www.coupang.com/vp/products/9411369136?itemId=27964424507&vendorItemId=94922436471",
@@ -247,6 +295,10 @@
         {
           "date": "2026-11-28",
           "price": 77150
+        },
+        {
+          "date": "2026-11-29",
+          "price": 97980
         }
       ]
     }
