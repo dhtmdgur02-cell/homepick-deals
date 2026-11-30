@@ -236,6 +236,7 @@
     align-items: center;
     gap: 6px;
     align-self: start;
+    justify-self: start;
     font-size: 12px;
     font-weight: 600;
     border: 1px solid var(--line);
@@ -825,7 +826,7 @@
     var active = (data.pickles || []).filter(function (p) { return p.status && p.status.key === "active"; }).length;
     var setup = (data.pickles || []).length - active;
     document.getElementById("desks-note").textContent =
-      (data.pickles || []).length + "대 · 가동 " + active + ", 세팅 " + setup;
+      "가동 " + active + "대, 세팅 " + setup + "대";
   }
 
   function renderHeader() {
