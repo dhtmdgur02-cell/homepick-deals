@@ -142,7 +142,9 @@
     border-color: var(--line-2);
   }
   .btn-line:hover { background: #f0efe8; }
-  .btn:disabled { opacity: .45; cursor: not-allowed; }
+  .btn:disabled, .btn[aria-disabled="true"] { opacity: .45; cursor: not-allowed; }
+  .btn[aria-disabled="true"] { pointer-events: none; }
+  .btn-solid { display: inline-block; text-align: center; text-decoration: none; }
 
   /* ---------- 섹션 ---------- */
   main { padding-bottom: 40px; }
@@ -684,7 +686,7 @@
     </div>
 
     <div class="compose-actions">
-      <button type="button" class="btn btn-solid" id="submit-issue" disabled>GitHub Issue로 등록</button>
+      <a class="btn btn-solid" id="submit-issue" href="#" target="_blank" rel="noopener" aria-disabled="true">GitHub Issue로 등록</a>
       <button type="button" class="btn btn-line" id="copy-directive" disabled>지시문 복사</button>
     </div>
   </div>
@@ -880,7 +882,13 @@
     var copyBtn = document.getElementById("copy-directive");
 
     preview.textContent = v.title ? directiveText(v) : "";
-    issueBtn.disabled = !v.title;
+    if (v.title) {
+      issueBtn.setAttribute("href", issueUrl(v));
+      issueBtn.removeAttribute("aria-disabled");
+    } else {
+      issueBtn.setAttribute("href", "#");
+      issueBtn.setAttribute("aria-disabled", "true");
+    }
     copyBtn.disabled = !v.title;
 
     if (copyBtn.dataset.defaultLabel === undefined) copyBtn.dataset.defaultLabel = copyBtn.textContent;
@@ -936,10 +944,10 @@
       if (e.target && e.target.name && (e.target.name === "owner" || e.target.name === "priority")) refreshPreview();
     });
 
-    document.getElementById("submit-issue").addEventListener("click", function () {
+    document.getElementById("submit-issue").addEventListener("click", function (e) {
       var v = composeValues();
-      if (!v.title) return;
-      window.open(issueUrl(v), "_blank", "noopener");
+      if (!v.title) { e.preventDefault(); return; }
+      this.setAttribute("href", issueUrl(v));
     });
 
     document.getElementById("copy-directive").addEventListener("click", function (e) {
