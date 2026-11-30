@@ -1,0 +1,990 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>피클 오피스 · 승혁 님 작업실</title>
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#141a17" />
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+<style>
+  :root {
+    --ink: #141a17;
+    --ink-2: #2c352f;
+    --paper: #f4f3ed;
+    --surface: #fffef9;
+    --surface-2: #faf9f3;
+    --line: #dfdbd1;
+    --line-2: #c9c4b6;
+    --muted: #6d685d;
+    --accent: #25634a;
+    --accent-soft: #e6efe9;
+    --high: #b8402b;
+    --high-soft: #fbeae5;
+    --wait: #8f6414;
+    --wait-soft: #f7eeda;
+    --mono: ui-monospace, "SFMono-Regular", "D2Coding", Menlo, Consolas, monospace;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, -apple-system, sans-serif;
+    line-height: 1.55;
+    letter-spacing: -0.01em;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: inherit; }
+
+  .wrap {
+    width: min(1140px, 100%);
+    margin: 0 auto;
+    padding: 0 22px;
+  }
+
+  /* ---------- 상단 바 ---------- */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--ink);
+    color: #f2f1e9;
+    border-bottom: 1px solid #303a32;
+  }
+  .topbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 0;
+  }
+  .brand-mark {
+    width: 11px;
+    height: 22px;
+    border-radius: 2px;
+    background: linear-gradient(180deg, #7fb191 0%, #3d7d5d 55%, #235640 100%);
+    flex: none;
+  }
+  .brand-line {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .brand-sub {
+    margin: 1px 0 0;
+    font-size: 12px;
+    color: #a9b4ac;
+  }
+  .topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .stamp {
+    margin: 0;
+    display: flex;
+    align-items: baseline;
+    gap: 7px;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: #cfd6d1;
+  }
+  .stamp-k {
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+    color: #93a09a;
+    letter-spacing: 0;
+  }
+  .btn {
+    font: inherit;
+    cursor: pointer;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    padding: 9px 15px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    transition: background-color .15s ease, color .15s ease, border-color .15s ease;
+  }
+  .btn:focus-visible,
+  .seg input:focus-visible + span,
+  .icon-btn:focus-visible { outline: 2px solid #6fa989; outline-offset: 2px; }
+  .btn-primary {
+    background: #e9eeea;
+    color: var(--ink);
+    border-color: #e9eeea;
+  }
+  .btn-primary:hover { background: #fff; border-color: #fff; }
+  .btn-solid {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+  .btn-solid:hover { background: #1d5340; border-color: #1d5340; }
+  .btn-line {
+    background: transparent;
+    color: var(--ink);
+    border-color: var(--line-2);
+  }
+  .btn-line:hover { background: #f0efe8; }
+  .btn:disabled { opacity: .45; cursor: not-allowed; }
+
+  /* ---------- 섹션 ---------- */
+  main { padding-bottom: 40px; }
+
+  .section { margin-top: 30px; }
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+  .section-head h2 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  .section-note {
+    margin: 0;
+    font-size: 12.5px;
+    color: var(--muted);
+    font-family: var(--mono);
+  }
+
+  /* ---------- 데스크 보드 ---------- */
+  .desks {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border: 1px solid var(--line);
+    background: var(--surface);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .desk {
+    padding: 20px 20px 18px;
+    border-left: 1px solid var(--line);
+    display: grid;
+    gap: 14px;
+    align-content: start;
+    min-width: 0;
+  }
+  .desk:first-child { border-left: 0; }
+
+  .seat {
+    margin: 0;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    color: #928d81;
+  }
+  .name-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 3px;
+  }
+  .desk-name {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+  }
+  .badge {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: 3px;
+    padding: 1px 6px;
+    white-space: nowrap;
+  }
+  .handle {
+    margin: 0;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .role {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: var(--ink-2);
+    word-break: keep-all;
+  }
+
+  .status {
+    margin: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    align-self: start;
+    font-size: 12px;
+    font-weight: 600;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 3px 9px 3px 8px;
+    background: var(--surface-2);
+  }
+  .status .dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    flex: none;
+  }
+  .status-active { color: var(--accent); border-color: #bcd4c6; background: var(--accent-soft); }
+  .status-active .dot { background: var(--accent); }
+  .status-setup { color: var(--wait); border-color: #ddcba4; background: var(--wait-soft); }
+  .status-setup .dot { background: var(--wait); box-shadow: 0 0 0 2px #f7eeda inset, 0 0 0 1px var(--wait); }
+
+  .current { border-top: 1px dashed var(--line); padding-top: 11px; }
+  .micro {
+    margin: 0 0 3px;
+    font-size: 11px;
+    color: #8b8678;
+    letter-spacing: 0;
+  }
+  .current-text {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--ink-2);
+    word-break: keep-all;
+  }
+
+  .counts {
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    gap: 0;
+    justify-content: start;
+    border-top: 1px solid var(--line);
+    padding-top: 11px;
+  }
+  .count {
+    padding-right: 18px;
+    margin-right: 18px;
+    border-right: 1px solid var(--line);
+  }
+  .count:last-child { border-right: 0; margin-right: 0; padding-right: 0; }
+  .count-v {
+    display: block;
+    font-family: var(--mono);
+    font-size: 17px;
+    line-height: 1.2;
+    color: var(--ink);
+  }
+  .count-k {
+    display: block;
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 1px;
+  }
+  .count.is-zero .count-v { color: #a9a49a; }
+
+  /* ---------- 업무 보드 ---------- */
+  .lanes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border: 1px solid var(--line);
+    background: var(--surface);
+    border-radius: 8px;
+    overflow: hidden;
+    align-items: stretch;
+  }
+  .lane {
+    padding: 16px 14px 18px;
+    border-left: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+  }
+  .lane:first-child { border-left: 0; }
+  .lane[data-status="waiting"] { background: var(--surface-2); }
+  .lane[data-status="done"] { background: #f7f6f0; }
+
+  .lane-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 2px 7px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 2px;
+  }
+  .lane-head h3 {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  .lane-count {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-left: auto;
+  }
+  .lane-empty {
+    margin: 4px 2px;
+    font-size: 12.5px;
+    color: #a19c92;
+  }
+
+  .task {
+    display: grid;
+    gap: 7px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 3px solid transparent;
+    border-radius: 5px;
+    padding: 11px 12px 12px;
+    min-width: 0;
+  }
+  .lane[data-status="done"] .task { background: transparent; border-color: #e3dfd5; }
+  .task[data-priority="high"] { border-left-color: var(--high); }
+  .task[data-priority="low"] { border-left-color: #d8d4c9; }
+
+  .task-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+  }
+  .task-title {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.42;
+    letter-spacing: -0.015em;
+    word-break: keep-all;
+    flex: 1;
+  }
+  .lane[data-status="done"] .task-title { color: #4d534e; }
+  .pri {
+    flex: none;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0;
+    border-radius: 3px;
+    padding: 1px 5px;
+    margin-top: 2px;
+  }
+  .pri-high { color: var(--high); background: var(--high-soft); }
+  .pri-low { color: #8b8678; background: #f0eee7; }
+
+  .task-detail {
+    margin: 0;
+    font-size: 12.5px;
+    line-height: 1.6;
+    color: var(--muted);
+    word-break: keep-all;
+  }
+
+  .task-foot {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-top: 1px;
+  }
+  .owner {
+    font-size: 11px;
+    color: var(--ink-2);
+    background: #f0efe8;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    padding: 0 5px;
+    line-height: 1.6;
+  }
+  .owner.is-user { color: var(--wait); background: var(--wait-soft); border-color: #e3d3b0; }
+  .task-meta {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: #948f83;
+    margin-left: auto;
+    text-align: right;
+  }
+
+  /* ---------- 푸터 ---------- */
+  .foot {
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .foot p { margin: 0; }
+  .foot-links { display: flex; gap: 14px; }
+  .foot-links a { text-decoration: none; border-bottom: 1px solid var(--line-2); padding-bottom: 1px; }
+  .foot-links a:hover { border-color: var(--ink-2); color: var(--ink); }
+
+  /* ---------- 모달 ---------- */
+  dialog {
+    width: min(540px, calc(100vw - 28px));
+    max-height: min(86vh, 720px);
+    padding: 0;
+    border: 1px solid var(--line-2);
+    border-radius: 10px;
+    background: var(--surface);
+    color: var(--ink);
+    box-shadow: 0 24px 60px rgba(20, 26, 23, .28);
+    overflow: auto;
+  }
+  dialog::backdrop { background: rgba(16, 22, 18, .55); }
+
+  .compose-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 16px 18px 13px;
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    background: var(--surface);
+    z-index: 1;
+  }
+  .compose-head h2 { margin: 0; font-size: 16px; font-weight: 700; letter-spacing: -0.02em; }
+  .icon-btn {
+    font: inherit;
+    font-size: 13px;
+    color: var(--muted);
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    padding: 4px 9px;
+    cursor: pointer;
+  }
+  .icon-btn:hover { color: var(--ink); border-color: var(--line-2); }
+
+  .compose-body { padding: 16px 18px 4px; display: grid; gap: 15px; }
+  .field { display: grid; gap: 6px; margin: 0; padding: 0; border: 0; min-width: 0; }
+  .field > legend, .field > label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--ink-2);
+    padding: 0;
+  }
+  .field input[type="text"], .field textarea {
+    font: inherit;
+    font-size: 14px;
+    color: var(--ink);
+    background: #fff;
+    border: 1px solid var(--line-2);
+    border-radius: 5px;
+    padding: 9px 11px;
+    width: 100%;
+    letter-spacing: -0.01em;
+  }
+  .field textarea { min-height: 92px; resize: vertical; line-height: 1.6; }
+  .field input[type="text"]:focus, .field textarea:focus {
+    outline: 2px solid #9cc2ac;
+    outline-offset: 0;
+    border-color: var(--accent);
+  }
+  .field input::placeholder, .field textarea::placeholder { color: #a8a39a; }
+
+  .seg { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 2px; }
+  .seg label { position: relative; display: inline-flex; cursor: pointer; }
+  .seg input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+  .seg span {
+    font-size: 13px;
+    padding: 7px 11px;
+    border: 1px solid var(--line-2);
+    border-radius: 6px;
+    color: var(--ink-2);
+    background: #fff;
+    transition: background-color .12s ease, border-color .12s ease, color .12s ease;
+  }
+  .seg label:hover span { border-color: #a9a396; }
+  .seg input:checked + span {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+  .seg-note { font-size: 11.5px; color: var(--muted); margin: 0; }
+
+  .preview-wrap { display: grid; gap: 6px; }
+  .preview-label { font-size: 12px; font-weight: 600; color: var(--ink-2); }
+  .preview {
+    margin: 0;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    line-height: 1.65;
+    color: var(--ink-2);
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    padding: 10px 11px;
+    white-space: pre-wrap;
+    word-break: break-word;
+    max-height: 132px;
+    overflow: auto;
+  }
+  .preview:empty::before { content: "제목을 입력하면 지시문이 여기에 만들어집니다."; color: #a8a39a; }
+
+  .compose-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 3px;
+  }
+  .compose-actions .btn-solid { flex: 1 1 190px; }
+  .compose-foot {
+    padding: 10px 18px 16px;
+    font-size: 11.5px;
+    color: var(--muted);
+    line-height: 1.55;
+  }
+
+  /* ---------- 반응형 ---------- */
+  @media (max-width: 860px) {
+    .desks { grid-template-columns: 1fr; }
+    .desk { border-left: 0; border-top: 1px solid var(--line); }
+    .desk:first-child { border-top: 0; }
+    .lanes { grid-template-columns: 1fr; }
+    .lane { border-left: 0; border-top: 1px solid var(--line); }
+    .lane:first-child { border-top: 0; }
+  }
+
+  @media (max-width: 560px) {
+    .wrap { padding: 0 14px; }
+    .topbar-inner { padding-top: 12px; padding-bottom: 12px; gap: 10px; }
+    .brand-line { font-size: 15px; }
+    .topbar-right { gap: 10px; width: 100%; }
+    .stamp { order: 3; flex-basis: 100%; font-size: 11.5px; border-top: 1px solid #2b342e; padding-top: 8px; }
+    .topbar-right .btn { margin-left: auto; padding: 8px 13px; font-size: 13.5px; }
+    .section { margin-top: 24px; }
+    .desk { padding: 17px 15px 16px; gap: 12px; }
+    .desk-name { font-size: 18px; }
+    .lane { padding: 14px 11px 15px; }
+    .task { padding: 10px 11px 11px; }
+    .task-title { font-size: 13.5px; }
+    .task-detail { font-size: 12.5px; }
+    .count-v { font-size: 16px; }
+    .count { padding-right: 14px; margin-right: 14px; }
+    .foot { font-size: 11.5px; }
+    .compose-actions .btn { flex: 1 1 100%; }
+    .compose-actions .btn-solid { order: -1; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div>
+        <p class="brand-line">피클 오피스</p>
+        <p class="brand-sub">승혁 님 작업실</p>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <p class="stamp">
+        <span class="stamp-k">마지막 업데이트</span>
+        <span id="updated-at">불러오는 중</span>
+      </p>
+      <button type="button" class="btn btn-primary" id="open-compose">새 업무 지시</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="section" aria-labelledby="desks-h">
+    <div class="section-head">
+      <h2 id="desks-h">데스크</h2>
+      <p class="section-note" id="desks-note"></p>
+    </div>
+    <div class="desks" id="desks"></div>
+  </section>
+
+  <section class="section" aria-labelledby="board-h">
+    <div class="section-head">
+      <h2 id="board-h">업무 보드</h2>
+      <p class="section-note" id="board-note"></p>
+    </div>
+    <div class="lanes" id="lanes"></div>
+  </section>
+
+  <footer class="foot">
+    <p>블랙1·블랙2와 일을 주고받으려면 양쪽 연락처 공개 범위가 ‘전부 공유하는 사이’여야 합니다.</p>
+    <p class="foot-links">
+      <a href="../">데일리딜 사이트</a>
+      <a href="https://github.com/dhtmdgur02-cell/homepick-deals" target="_blank" rel="noopener">저장소</a>
+      <a href="https://github.com/dhtmdgur02-cell/homepick-deals/issues" target="_blank" rel="noopener">이슈</a>
+    </p>
+  </footer>
+</main>
+
+<dialog id="compose" aria-labelledby="compose-title">
+  <div class="compose-head">
+    <h2 id="compose-title">새 업무 지시</h2>
+    <button type="button" class="icon-btn" id="close-compose">닫기</button>
+  </div>
+
+  <div class="compose-body">
+    <fieldset class="field">
+      <legend>담당 피클</legend>
+      <div class="seg" role="radiogroup" aria-label="담당 피클">
+        <label><input type="radio" name="owner" value="black" checked /><span>블랙 · 총괄</span></label>
+        <label><input type="radio" name="owner" value="black1" /><span>블랙1 · 쇼츠</span></label>
+        <label><input type="radio" name="owner" value="black2" /><span>블랙2 · 블로그·리서치·인스타</span></label>
+      </div>
+    </fieldset>
+
+    <div class="field">
+      <label for="compose-subject">업무 제목</label>
+      <input type="text" id="compose-subject" maxlength="120" placeholder="예: homepick_011 릴스·쇼츠 제작" autocomplete="off" />
+    </div>
+
+    <div class="field">
+      <label for="compose-body">상세 내용</label>
+      <textarea id="compose-body" placeholder="상품, 마감 시각, 참고 링크처럼 맡길 사람이 알아야 할 것"></textarea>
+    </div>
+
+    <fieldset class="field">
+      <legend>우선순위</legend>
+      <div class="seg" role="radiogroup" aria-label="우선순위">
+        <label><input type="radio" name="priority" value="high" /><span>높음</span></label>
+        <label><input type="radio" name="priority" value="normal" checked /><span>보통</span></label>
+        <label><input type="radio" name="priority" value="low" /><span>낮음</span></label>
+      </div>
+    </fieldset>
+
+    <div class="preview-wrap">
+      <span class="preview-label">보낼 지시문</span>
+      <pre class="preview" id="compose-preview" aria-live="polite"></pre>
+    </div>
+
+    <div class="compose-actions">
+      <button type="button" class="btn btn-solid" id="submit-issue" disabled>GitHub Issue로 등록</button>
+      <button type="button" class="btn btn-line" id="copy-directive" disabled>지시문 복사</button>
+    </div>
+  </div>
+
+  <p class="compose-foot">Issue 등록은 GitHub에 로그인된 새 탭에서 열립니다. 등록 버튼을 누른 뒤 열린 화면에서 한 번 더 확정하면 접수됩니다.</p>
+</dialog>
+
+<script>
+(function () {
+  "use strict";
+
+  var REPO = "dhtmdgur02-cell/homepick-deals";
+  var OWNER_LABEL = { black: "블랙", black1: "블랙1", black2: "블랙2", seunghyeok: "승혁" };
+  var PRIORITY_LABEL = { high: "높음", normal: "보통", low: "낮음" };
+  var STATUS_ORDER = ["doing", "waiting", "done"];
+  var STATUS_LABEL = { doing: "진행 중", waiting: "대기", done: "완료" };
+
+  var data = null;
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined && text !== null) node.textContent = text;
+    return node;
+  }
+
+  function fmtStamp(iso) {
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return "—";
+    var parts = new Intl.DateTimeFormat("ko-KR", {
+      timeZone: "Asia/Seoul", month: "numeric", day: "numeric",
+      weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false
+    }).formatToParts(d);
+    var map = {};
+    parts.forEach(function (p) { map[p.type] = p.value; });
+    return map.month + "/" + map.day + " (" + (map.weekday || "") + ") " + map.hour + ":" + map.minute;
+  }
+
+  function countFor(pickleId, status) {
+    return (data.tasks || []).filter(function (t) {
+      return t.status === status && (t.owners || []).indexOf(pickleId) !== -1;
+    }).length;
+  }
+
+  /* ---------- 데스크 ---------- */
+  function renderDesks() {
+    var host = document.getElementById("desks");
+    host.textContent = "";
+    (data.pickles || []).forEach(function (p) {
+      var desk = el("article", "desk");
+
+      var head = el("div", "desk-head");
+      head.appendChild(el("p", "seat", p.seat || ""));
+
+      var nameRow = el("div", "name-row");
+      nameRow.appendChild(el("h3", "desk-name", p.name));
+      if (p.badge) nameRow.appendChild(el("span", "badge", p.badge));
+      head.appendChild(nameRow);
+
+      head.appendChild(el("p", "handle", p.handle || ""));
+      head.appendChild(el("p", "role", p.role || ""));
+      desk.appendChild(head);
+
+      var status = el("p", "status " + (p.status && p.status.key === "active" ? "status-active" : "status-setup"));
+      status.appendChild(el("span", "dot"));
+      status.appendChild(el("span", null, (p.status && p.status.label) || "—"));
+      desk.appendChild(status);
+
+      var current = el("div", "current");
+      current.appendChild(el("p", "micro", "지금 하는 일"));
+      current.appendChild(el("p", "current-text", p.current || "—"));
+      desk.appendChild(current);
+
+      var counts = el("div", "counts");
+      [["doing", "진행"], ["waiting", "대기"], ["done", "완료"]].forEach(function (pair) {
+        var n = countFor(p.id, pair[0]);
+        var cell = el("div", "count" + (n === 0 ? " is-zero" : ""));
+        cell.appendChild(el("span", "count-v", String(n)));
+        cell.appendChild(el("span", "count-k", pair[1]));
+        counts.appendChild(cell);
+      });
+      desk.appendChild(counts);
+
+      host.appendChild(desk);
+    });
+  }
+
+  /* ---------- 업무 보드 ---------- */
+  function renderTask(t) {
+    var card = el("article", "task");
+    card.dataset.priority = t.priority || "normal";
+
+    var top = el("div", "task-top");
+    top.appendChild(el("h4", "task-title", t.title));
+    if (t.priority === "high") top.appendChild(el("span", "pri pri-high", "높음"));
+    else if (t.priority === "low") top.appendChild(el("span", "pri pri-low", "낮음"));
+    card.appendChild(top);
+
+    if (t.detail) card.appendChild(el("p", "task-detail", t.detail));
+
+    var foot = el("div", "task-foot");
+    (t.owners || []).forEach(function (id) {
+      var chip = el("span", "owner" + (id === "seunghyeok" ? " is-user" : ""), OWNER_LABEL[id] || id);
+      foot.appendChild(chip);
+    });
+    if (t.meta) foot.appendChild(el("span", "task-meta", t.meta));
+    card.appendChild(foot);
+
+    return card;
+  }
+
+  function renderBoard() {
+    var host = document.getElementById("lanes");
+    host.textContent = "";
+    var summary = [];
+
+    STATUS_ORDER.forEach(function (status) {
+      var items = (data.tasks || []).filter(function (t) { return t.status === status; });
+      summary.push(STATUS_LABEL[status] + " " + items.length);
+
+      var lane = el("section", "lane");
+      lane.dataset.status = status;
+
+      var head = el("div", "lane-head");
+      head.appendChild(el("h3", null, STATUS_LABEL[status]));
+      head.appendChild(el("span", "lane-count", String(items.length)));
+      lane.appendChild(head);
+
+      if (!items.length) {
+        lane.appendChild(el("p", "lane-empty", "지금은 비어 있습니다."));
+      } else {
+        items.forEach(function (t) { lane.appendChild(renderTask(t)); });
+      }
+      host.appendChild(lane);
+    });
+
+    document.getElementById("board-note").textContent = summary.join(" · ");
+
+    var active = (data.pickles || []).filter(function (p) { return p.status && p.status.key === "active"; }).length;
+    var setup = (data.pickles || []).length - active;
+    document.getElementById("desks-note").textContent =
+      (data.pickles || []).length + "대 · 가동 " + active + ", 세팅 " + setup;
+  }
+
+  function renderHeader() {
+    document.getElementById("updated-at").textContent = fmtStamp(data.updatedAt);
+  }
+
+  /* ---------- 지시문 ---------- */
+  function currentOwner() {
+    var checked = document.querySelector('input[name="owner"]:checked');
+    return (checked && checked.value) || "black";
+  }
+  function currentPriority() {
+    var checked = document.querySelector('input[name="priority"]:checked');
+    return (checked && checked.value) || "normal";
+  }
+  function composeValues() {
+    return {
+      owner: currentOwner(),
+      title: document.getElementById("compose-subject").value.trim(),
+      body: document.getElementById("compose-body").value.trim(),
+      priority: currentPriority()
+    };
+  }
+  function directiveText(v) {
+    var head = "[업무지시 → " + (OWNER_LABEL[v.owner] || v.owner) + "] " + v.title;
+    var lines = [head, "우선순위: " + PRIORITY_LABEL[v.priority]];
+    if (v.body) lines.push("", v.body);
+    return lines.join("\n");
+  }
+  function issueUrl(v) {
+    var body = [
+      "담당: " + (OWNER_LABEL[v.owner] || v.owner),
+      "우선순위: " + PRIORITY_LABEL[v.priority],
+      "",
+      "--- 상세 ---",
+      v.body || "(상세 내용 없음)",
+      "",
+      "---",
+      "요청 경로: 피클 오피스 · 승혁 님 작업실",
+      "https://dhtmdgur02-cell.github.io/homepick-deals/office/"
+    ].join("\n");
+    return "https://github.com/" + REPO + "/issues/new?title=" +
+      encodeURIComponent("[업무지시 → " + (OWNER_LABEL[v.owner] || v.owner) + "] " + v.title) +
+      "&body=" + encodeURIComponent(body);
+  }
+
+  function refreshPreview() {
+    var v = composeValues();
+    var preview = document.getElementById("compose-preview");
+    var issueBtn = document.getElementById("submit-issue");
+    var copyBtn = document.getElementById("copy-directive");
+
+    preview.textContent = v.title ? directiveText(v) : "";
+    issueBtn.disabled = !v.title;
+    copyBtn.disabled = !v.title;
+
+    if (copyBtn.dataset.defaultLabel === undefined) copyBtn.dataset.defaultLabel = copyBtn.textContent;
+    copyBtn.textContent = copyBtn.dataset.defaultLabel;
+  }
+
+  function openCompose() {
+    var dlg = document.getElementById("compose");
+    if (typeof dlg.showModal === "function") dlg.showModal();
+    else dlg.setAttribute("open", "");
+    refreshPreview();
+    setTimeout(function () { document.getElementById("compose-subject").focus(); }, 40);
+  }
+  function closeCompose() {
+    var dlg = document.getElementById("compose");
+    if (typeof dlg.close === "function") dlg.close();
+    else dlg.removeAttribute("open");
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text).catch(function () { return legacyCopy(text); });
+    }
+    return Promise.resolve(legacyCopy(text));
+  }
+  function legacyCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "-1000px";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); } catch (e) { /* ignore */ }
+    document.body.removeChild(ta);
+  }
+
+  function bindCompose() {
+    document.getElementById("open-compose").addEventListener("click", openCompose);
+    document.getElementById("close-compose").addEventListener("click", closeCompose);
+
+    var dlg = document.getElementById("compose");
+    dlg.addEventListener("click", function (e) {
+      if (e.target !== dlg) return;
+      var r = dlg.getBoundingClientRect();
+      if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) closeCompose();
+    });
+
+    ["compose-subject", "compose-body"].forEach(function (id) {
+      document.getElementById(id).addEventListener("input", refreshPreview);
+    });
+    dlg.addEventListener("change", function (e) {
+      if (e.target && e.target.name && (e.target.name === "owner" || e.target.name === "priority")) refreshPreview();
+    });
+
+    document.getElementById("submit-issue").addEventListener("click", function () {
+      var v = composeValues();
+      if (!v.title) return;
+      window.open(issueUrl(v), "_blank", "noopener");
+    });
+
+    document.getElementById("copy-directive").addEventListener("click", function (e) {
+      var v = composeValues();
+      if (!v.title) return;
+      var btn = e.currentTarget;
+      copyText(directiveText(v)).then(function () {
+        btn.textContent = "복사했어요";
+        setTimeout(function () {
+          if (btn.dataset.defaultLabel) btn.textContent = btn.dataset.defaultLabel;
+        }, 1800);
+      });
+    });
+
+    // 열기 전에 미리 한 번 계산해 두어 버튼 기본값을 잡는다.
+    refreshPreview();
+  }
+
+  /* ---------- 시작 ---------- */
+  function fail(message) {
+    document.getElementById("updated-at").textContent = "—";
+    var host = document.getElementById("lanes");
+    host.textContent = "";
+    var lane = el("section", "lane");
+    lane.appendChild(el("p", "lane-empty", message));
+    host.appendChild(lane);
+  }
+
+  fetch("data.json", { cache: "no-store" })
+    .then(function (res) {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json();
+    })
+    .then(function (json) {
+      data = json;
+      renderHeader();
+      renderDesks();
+      renderBoard();
+      refreshPreview();
+    })
+    .catch(function () {
+      fail("업무 데이터를 불러오지 못했습니다. 새로고침해 주세요.");
+    });
+
+  bindCompose();
+})();
+</script>
+</body>
+</html>
