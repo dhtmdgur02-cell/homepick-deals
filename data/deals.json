@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:35:25+09:00",
+  "updatedAt": "2026-12-02T21:37:22+09:00",
   "currency": "KRW",
   "note": "쿠팡 판매가 기준. 쿠폰·카드 할인에 따라 결제 금액은 달라질 수 있습니다.",
   "items": [
@@ -31,6 +31,10 @@
         {
           "date": "2026-12-01",
           "price": 12980
+        },
+        {
+          "date": "2026-12-02",
+          "price": 12980
         }
       ]
     },
@@ -38,9 +42,9 @@
       "id": "codi-lavender-30m-30",
       "name": "코디 라벤더 3겹 롤화장지, 30m, 30롤",
       "category": "생필품",
-      "price": 12750,
+      "price": 12110,
       "originalPrice": 20900,
-      "discountRate": 39,
+      "discountRate": 42,
       "rocket": true,
       "reviews": 217005,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/21527656229925-8997eeee-443c-41d8-84f5-2821f75fa121.jpg",
@@ -62,6 +66,10 @@
         {
           "date": "2026-12-01",
           "price": 12750
+        },
+        {
+          "date": "2026-12-02",
+          "price": 12110
         }
       ]
     },
@@ -92,6 +100,10 @@
         },
         {
           "date": "2026-12-01",
+          "price": 26080
+        },
+        {
+          "date": "2026-12-02",
           "price": 26080
         }
       ]
@@ -124,6 +136,10 @@
         {
           "date": "2026-12-01",
           "price": 34920
+        },
+        {
+          "date": "2026-12-02",
+          "price": 34920
         }
       ]
     },
@@ -155,6 +171,10 @@
         {
           "date": "2026-12-01",
           "price": 14490
+        },
+        {
+          "date": "2026-12-02",
+          "price": 14490
         }
       ]
     },
@@ -162,9 +182,9 @@
       "id": "persil-refill-2l-6",
       "name": "퍼실 딥클린 플러스 라벤더젤 드럼용 세제 리필, 2L, 6개",
       "category": "생필품",
-      "price": 44340,
+      "price": 42330,
       "originalPrice": 137400,
-      "discountRate": 68,
+      "discountRate": 69,
       "rocket": true,
       "reviews": 145688,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/c6340da0-dcb4-49d5-9a65-042ca3bf20905286070545996630373.png",
@@ -186,6 +206,10 @@
         {
           "date": "2026-12-01",
           "price": 44340
+        },
+        {
+          "date": "2026-12-02",
+          "price": 42330
         }
       ]
     },
@@ -216,6 +240,10 @@
         },
         {
           "date": "2026-12-01",
+          "price": 16250
+        },
+        {
+          "date": "2026-12-02",
           "price": 16250
         }
       ]
@@ -248,6 +276,10 @@
         {
           "date": "2026-12-01",
           "price": 16050
+        },
+        {
+          "date": "2026-12-02",
+          "price": 16050
         }
       ]
     },
@@ -278,6 +310,10 @@
         },
         {
           "date": "2026-12-01",
+          "price": 26530
+        },
+        {
+          "date": "2026-12-02",
           "price": 26530
         }
       ]
@@ -310,6 +346,10 @@
         {
           "date": "2026-12-01",
           "price": 89900
+        },
+        {
+          "date": "2026-12-02",
+          "price": 89900
         }
       ]
     },
@@ -340,6 +380,10 @@
         },
         {
           "date": "2026-12-01",
+          "price": 43230
+        },
+        {
+          "date": "2026-12-02",
           "price": 43230
         }
       ]
@@ -372,6 +416,10 @@
         {
           "date": "2026-12-01",
           "price": 50850
+        },
+        {
+          "date": "2026-12-02",
+          "price": 50850
         }
       ]
     },
@@ -379,9 +427,9 @@
       "id": "bosch-gsr120li",
       "name": "보쉬 충전 전동 드릴 드라이버 1B GSR 120-LI",
       "category": "가젯·특가",
-      "price": 104200,
+      "price": 99480,
       "originalPrice": 187000,
-      "discountRate": 44,
+      "discountRate": 47,
       "rocket": true,
       "reviews": 196,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/03/04/11/5/2be48622-ff40-48f1-90de-3e6b16d0446c.jpg",
@@ -403,6 +451,10 @@
         {
           "date": "2026-12-01",
           "price": 104200
+        },
+        {
+          "date": "2026-12-02",
+          "price": 99480
         }
       ]
     }
