@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:42:21+09:00",
+  "updatedAt": "2026-12-05T21:48:52+09:00",
   "currency": "KRW",
   "note": "쿠팡 판매가 기준. 쿠폰·카드 할인에 따라 결제 금액은 달라질 수 있습니다.",
   "items": [
@@ -11,7 +11,7 @@
       "originalPrice": 14980,
       "discountRate": 13,
       "rocket": false,
-      "reviews": 1110075,
+      "reviews": 875797,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/4e7b/d5056f2e8f435b68a9a71aebf7dbf7350e1fcb0a5f595a4bdcf1675704d6.jpg",
       "url": "https://link.coupang.com/a/i26Cem31cO",
       "sourceUrl": "https://www.coupang.com/vp/products/9725928342?itemId=29105043423&vendorItemId=95091295988",
@@ -39,45 +39,10 @@
         {
           "date": "2026-12-03",
           "price": 12980
-        }
-      ]
-    },
-    {
-      "id": "codi-lavender-30m-30",
-      "name": "코디 라벤더 3겹 롤화장지, 30m, 30롤",
-      "category": "생필품",
-      "price": 12110,
-      "originalPrice": 20900,
-      "discountRate": 42,
-      "rocket": true,
-      "reviews": 217372,
-      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/21527656229925-8997eeee-443c-41d8-84f5-2821f75fa121.jpg",
-      "url": "https://link.coupang.com/a/i26q03aPAG",
-      "sourceUrl": "https://www.coupang.com/vp/products/7139251151?itemId=17920653689&vendorItemId=3000136317",
-      "history": [
-        {
-          "date": "2026-11-28",
-          "price": 12900
         },
         {
-          "date": "2026-11-29",
-          "price": 12900
-        },
-        {
-          "date": "2026-11-30",
-          "price": 12900
-        },
-        {
-          "date": "2026-12-01",
-          "price": 12750
-        },
-        {
-          "date": "2026-12-02",
-          "price": 12110
-        },
-        {
-          "date": "2026-12-03",
-          "price": 12110
+          "date": "2026-12-05",
+          "price": 12980
         }
       ]
     },
@@ -89,7 +54,7 @@
       "originalPrice": 32890,
       "discountRate": 21,
       "rocket": true,
-      "reviews": 596954,
+      "reviews": 597923,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/368025593350777-4e8ba80a-a697-4d14-aeae-92c086317118.jpg",
       "url": "https://link.coupang.com/a/i26sb3L2Rw",
       "sourceUrl": "https://www.coupang.com/vp/products/9509930958?itemId=1052228937&vendorItemId=90950003988",
@@ -117,6 +82,10 @@
         {
           "date": "2026-12-03",
           "price": 26080
+        },
+        {
+          "date": "2026-12-05",
+          "price": 26080
         }
       ]
     },
@@ -128,7 +97,7 @@
       "originalPrice": 44900,
       "discountRate": 22,
       "rocket": false,
-      "reviews": 637,
+      "reviews": 640,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/68e1/8daf6854b0e0a31aec2a81cc0b406ed04eae5ee72f76fe67dfa3d6575204.png",
       "url": "https://link.coupang.com/a/i26ttJpHj2",
       "sourceUrl": "https://www.coupang.com/vp/products/7481340380?itemId=19542705492&vendorItemId=90547867808",
@@ -155,6 +124,10 @@
         },
         {
           "date": "2026-12-03",
+          "price": 34920
+        },
+        {
+          "date": "2026-12-05",
           "price": 34920
         }
       ]
@@ -195,6 +168,10 @@
         {
           "date": "2026-12-03",
           "price": 14490
+        },
+        {
+          "date": "2026-12-05",
+          "price": 14490
         }
       ]
     },
@@ -202,9 +179,9 @@
       "id": "persil-refill-2l-6",
       "name": "퍼실 딥클린 플러스 라벤더젤 드럼용 세제 리필, 2L, 6개",
       "category": "생필품",
-      "price": 44340,
+      "price": 51700,
       "originalPrice": 137400,
-      "discountRate": 68,
+      "discountRate": 62,
       "rocket": true,
       "reviews": 9834,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/c6340da0-dcb4-49d5-9a65-042ca3bf20905286070545996630373.png",
@@ -234,6 +211,10 @@
         {
           "date": "2026-12-03",
           "price": 44340
+        },
+        {
+          "date": "2026-12-05",
+          "price": 51700
         }
       ]
     },
@@ -245,7 +226,7 @@
       "originalPrice": 50300,
       "discountRate": 68,
       "rocket": true,
-      "reviews": 14320,
+      "reviews": 14390,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/82761387060929-53300f5d-a7ef-4481-b352-1d40a8a560a9.jpg",
       "url": "https://link.coupang.com/a/i26wIHFjci",
       "sourceUrl": "https://www.coupang.com/vp/products/8000288156?itemId=22276680173&vendorItemId=86951430393",
@@ -273,6 +254,10 @@
         {
           "date": "2026-12-03",
           "price": 16250
+        },
+        {
+          "date": "2026-12-05",
+          "price": 16250
         }
       ]
     },
@@ -284,7 +269,7 @@
       "originalPrice": 16900,
       "discountRate": 5,
       "rocket": true,
-      "reviews": 1993,
+      "reviews": 1998,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/45bd/896f02bdc483a5e835a52000a00f9d36004b062fa78b982df0274b86d1df.jpg",
       "url": "https://link.coupang.com/a/i2oPiuCeEm",
       "sourceUrl": "https://www.coupang.com/vp/products/7675707?itemId=33582878&vendorItemId=3049616215",
@@ -311,6 +296,10 @@
         },
         {
           "date": "2026-12-03",
+          "price": 16050
+        },
+        {
+          "date": "2026-12-05",
           "price": 16050
         }
       ]
@@ -351,6 +340,10 @@
         {
           "date": "2026-12-03",
           "price": 26530
+        },
+        {
+          "date": "2026-12-05",
+          "price": 26530
         }
       ]
     },
@@ -390,6 +383,10 @@
         {
           "date": "2026-12-03",
           "price": 89900
+        },
+        {
+          "date": "2026-12-05",
+          "price": 89900
         }
       ]
     },
@@ -397,9 +394,9 @@
       "id": "wostins-turbo-blower",
       "name": "우스틴스 충전식 무선 미니 터보 송풍기, 1세트",
       "category": "가젯·특가",
-      "price": 43230,
+      "price": 45230,
       "originalPrice": 90000,
-      "discountRate": 52,
+      "discountRate": 50,
       "rocket": true,
       "reviews": 759,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/99fe/f77edfdb85a436278b232945fd727016a8316fb4568d68cfa8ff1cb4deb7.jpg",
@@ -429,6 +426,10 @@
         {
           "date": "2026-12-03",
           "price": 43230
+        },
+        {
+          "date": "2026-12-05",
+          "price": 45230
         }
       ]
     },
@@ -468,6 +469,10 @@
         {
           "date": "2026-12-03",
           "price": 50850
+        },
+        {
+          "date": "2026-12-05",
+          "price": 50850
         }
       ]
     },
@@ -475,11 +480,11 @@
       "id": "bosch-gsr120li",
       "name": "보쉬 충전 전동 드릴 드라이버 1B GSR 120-LI",
       "category": "가젯·특가",
-      "price": 100200,
+      "price": 99480,
       "originalPrice": 187000,
-      "discountRate": 46,
+      "discountRate": 47,
       "rocket": true,
-      "reviews": 196,
+      "reviews": 200,
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/03/04/11/5/2be48622-ff40-48f1-90de-3e6b16d0446c.jpg",
       "url": "https://link.coupang.com/a/i26A8JHSDI",
       "sourceUrl": "https://www.coupang.com/vp/products/9411369136?itemId=27964424507&vendorItemId=94922436471",
@@ -507,6 +512,10 @@
         {
           "date": "2026-12-03",
           "price": 100200
+        },
+        {
+          "date": "2026-12-05",
+          "price": 99480
         }
       ]
     }
